@@ -51,3 +51,7 @@ src
                      └── UserControllerIntegrationTest.java  <-- 통합 테스트
 
 ```
+
+### 다음 주 목표 
+- 통합 테스트 작성 시 서비스에 대한 통합 테스트만 작성했는데 controller 단에 통합 테스트로 작성해보고 싶음
+- 단위 테스트도 service만 작성하는게 아닌 controller까지 작성해보고 싶음
