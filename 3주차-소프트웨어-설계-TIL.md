@@ -7,7 +7,7 @@
 ### 과제 시 진행했던 순서
 1. 소프트웨어 아키텍처 종류 및 개념 이해 
 
-[해당 포스트 내용 바로가기](https://velog.io/@skypark1110/%EC%8B%A4%EB%AC%B4%EC%97%90%EC%84%9C-%EC%9E%90%EC%A3%BC-%EC%93%B0%EB%8A%94-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EC%96%B4%EB%96%A4%EA%B2%8C-%EC%9E%88%EC%9D%84%EA%B9%8C)
+➡️ [해당 포스트 내용 바로가기](https://velog.io/@skypark1110/%EC%8B%A4%EB%AC%B4%EC%97%90%EC%84%9C-%EC%9E%90%EC%A3%BC-%EC%93%B0%EB%8A%94-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EC%96%B4%EB%96%A4%EA%B2%8C-%EC%9E%88%EC%9D%84%EA%B9%8C)
 
 2. 아키텍처 적용 및 도메인 분리 및 서비스 개발 진행 
 
